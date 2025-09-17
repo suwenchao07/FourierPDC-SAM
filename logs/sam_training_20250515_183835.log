@@ -1,0 +1,37 @@
+2025-05-15 18:38:35,882 - INFO - 设备: cuda
+2025-05-15 18:38:35,883 - INFO - 模型类型: vit_b
+2025-05-15 18:38:35,883 - INFO - 提示类型: point
+2025-05-15 18:38:35,883 - INFO - 训练目录: train
+2025-05-15 18:38:35,883 - INFO - 测试目录: test
+2025-05-15 18:38:35,883 - INFO - 日志保存目录: logs
+2025-05-15 18:38:35,883 - INFO - 模型保存目录: checkpoints
+2025-05-15 18:38:35,883 - INFO - 在train中找到子目录: ['images', 'labels', 'train_targets']
+2025-05-15 18:38:35,883 - INFO - 在test中找到子目录: ['images', 'labels', 'test_targets']
+2025-05-15 18:38:35,883 - INFO - 训练图像目录: train\images
+2025-05-15 18:38:35,883 - INFO - 训练标签目录: train\labels
+2025-05-15 18:38:35,883 - INFO - 训练掩码目录: train\train_targets
+2025-05-15 18:38:35,883 - INFO - 测试图像目录: test\images
+2025-05-15 18:38:35,883 - INFO - 测试标签目录: test\labels
+2025-05-15 18:38:35,884 - INFO - 测试掩码目录: test\test_targets
+2025-05-15 18:38:35,888 - INFO - 找到 5598 张图像
+2025-05-15 18:38:35,895 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000000_post_disaster_target.png', 'guatemala-volcano_00000000_pre_disaster_target.png', 'guatemala-volcano_00000001_post_disaster_target.png', 'guatemala-volcano_00000001_pre_disaster_target.png', 'guatemala-volcano_00000002_post_disaster_target.png', 'guatemala-volcano_00000002_pre_disaster_target.png', 'guatemala-volcano_00000006_post_disaster_target.png', 'guatemala-volcano_00000006_pre_disaster_target.png', 'guatemala-volcano_00000007_post_disaster_target.png', 'guatemala-volcano_00000007_pre_disaster_target.png']
+2025-05-15 18:38:35,895 - INFO - 有效图像: guatemala-volcano_00000000_post_disaster.png
+2025-05-15 18:38:35,895 - INFO - 有效图像: guatemala-volcano_00000000_pre_disaster.png
+2025-05-15 18:38:35,895 - INFO - 有效图像: guatemala-volcano_00000001_post_disaster.png
+2025-05-15 18:38:35,895 - INFO - 有效图像: guatemala-volcano_00000001_pre_disaster.png
+2025-05-15 18:38:35,895 - INFO - 有效图像: guatemala-volcano_00000002_post_disaster.png
+2025-05-15 18:38:36,159 - INFO - 找到 5598 张有效图像用于训练
+2025-05-15 18:38:36,161 - INFO - 找到 1866 张图像
+2025-05-15 18:38:36,163 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000003_post_disaster_target.png', 'guatemala-volcano_00000003_pre_disaster_target.png', 'guatemala-volcano_00000005_post_disaster_target.png', 'guatemala-volcano_00000005_pre_disaster_target.png', 'guatemala-volcano_00000009_post_disaster_target.png', 'guatemala-volcano_00000009_pre_disaster_target.png', 'guatemala-volcano_00000011_post_disaster_target.png', 'guatemala-volcano_00000011_pre_disaster_target.png', 'guatemala-volcano_00000021_post_disaster_target.png', 'guatemala-volcano_00000021_pre_disaster_target.png']
+2025-05-15 18:38:36,163 - INFO - 有效图像: guatemala-volcano_00000003_post_disaster.png
+2025-05-15 18:38:36,164 - INFO - 有效图像: guatemala-volcano_00000003_pre_disaster.png
+2025-05-15 18:38:36,164 - INFO - 有效图像: guatemala-volcano_00000005_post_disaster.png
+2025-05-15 18:38:36,164 - INFO - 有效图像: guatemala-volcano_00000005_pre_disaster.png
+2025-05-15 18:38:36,164 - INFO - 有效图像: guatemala-volcano_00000009_post_disaster.png
+2025-05-15 18:38:36,254 - INFO - 找到 1866 张有效图像用于训练
+2025-05-15 18:38:36,254 - INFO - 训练数据集大小: 5598
+2025-05-15 18:38:36,254 - INFO - 测试数据集大小: 1866
+2025-05-15 18:38:36,254 - INFO - 加载预训练模型 vit_b 从 sam_vit_b_01ec64.pth
+2025-05-15 18:38:36,923 - INFO - ===== Epoch 1/20 =====
+2025-05-15 18:38:36,923 - INFO - 当前学习率: 0.00001000
+2025-05-15 18:38:36,924 - INFO - 训练数据加载器长度: 2799

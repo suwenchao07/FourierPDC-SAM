@@ -1,0 +1,40 @@
+2025-05-19 11:45:28,329 - INFO - 设备: cuda
+2025-05-19 11:45:28,329 - INFO - 模型类型: vit_b
+2025-05-19 11:45:28,329 - INFO - 提示类型: point
+2025-05-19 11:45:28,329 - INFO - 训练目录: filtered_dataset/train
+2025-05-19 11:45:28,329 - INFO - 测试目录: filtered_dataset/test
+2025-05-19 11:45:28,329 - INFO - 日志保存目录: logs
+2025-05-19 11:45:28,330 - INFO - 模型保存目录: checkpoints
+2025-05-19 11:45:28,330 - INFO - 在filtered_dataset/train中找到子目录: ['images', 'labels', 'targets']
+2025-05-19 11:45:28,330 - INFO - 在filtered_dataset/test中找到子目录: ['images', 'labels', 'targets']
+2025-05-19 11:45:28,330 - INFO - 训练图像目录: filtered_dataset/train\images
+2025-05-19 11:45:28,330 - INFO - 训练标签目录: filtered_dataset/train\labels
+2025-05-19 11:45:28,330 - INFO - 训练掩码目录: filtered_dataset/train\targets
+2025-05-19 11:45:28,330 - INFO - 测试图像目录: filtered_dataset/test\images
+2025-05-19 11:45:28,330 - INFO - 测试标签目录: filtered_dataset/test\labels
+2025-05-19 11:45:28,330 - INFO - 测试掩码目录: filtered_dataset/test\targets
+2025-05-19 11:45:28,332 - INFO - 找到 1753 张图像
+2025-05-19 11:45:28,334 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000015_post_disaster_target.png', 'guatemala-volcano_00000015_pre_disaster_target.png', 'guatemala-volcano_00000023_post_disaster_target.png', 'guatemala-volcano_00000023_pre_disaster_target.png', 'guatemala-volcano_00000025_pre_disaster_target.png', 'hurricane-florence_00000000_post_disaster_target.png', 'hurricane-florence_00000000_pre_disaster_target.png', 'hurricane-florence_00000001_post_disaster_target.png', 'hurricane-florence_00000001_pre_disaster_target.png', 'hurricane-florence_00000003_post_disaster_target.png']
+2025-05-19 11:45:28,334 - INFO - 有效图像: guatemala-volcano_00000015_post_disaster.png
+2025-05-19 11:45:28,334 - INFO - 有效图像: guatemala-volcano_00000015_pre_disaster.png
+2025-05-19 11:45:28,334 - INFO - 有效图像: guatemala-volcano_00000023_post_disaster.png
+2025-05-19 11:45:28,334 - INFO - 有效图像: guatemala-volcano_00000023_pre_disaster.png
+2025-05-19 11:45:28,334 - INFO - 有效图像: guatemala-volcano_00000025_pre_disaster.png
+2025-05-19 11:45:28,411 - INFO - 找到 1753 张有效图像用于训练
+2025-05-19 11:45:28,412 - INFO - 找到 568 张图像
+2025-05-19 11:45:28,412 - INFO - 掩码目录中的前10个文件: ['hurricane-florence_00000004_pre_disaster_target.png', 'hurricane-florence_00000005_post_disaster_target.png', 'hurricane-florence_00000005_pre_disaster_target.png', 'hurricane-florence_00000013_post_disaster_target.png', 'hurricane-florence_00000013_pre_disaster_target.png', 'hurricane-florence_00000019_post_disaster_target.png', 'hurricane-florence_00000019_pre_disaster_target.png', 'hurricane-florence_00000046_post_disaster_target.png', 'hurricane-florence_00000046_pre_disaster_target.png', 'hurricane-florence_00000087_post_disaster_target.png']
+2025-05-19 11:45:28,413 - INFO - 有效图像: hurricane-florence_00000004_pre_disaster.png
+2025-05-19 11:45:28,413 - INFO - 有效图像: hurricane-florence_00000005_post_disaster.png
+2025-05-19 11:45:28,413 - INFO - 有效图像: hurricane-florence_00000005_pre_disaster.png
+2025-05-19 11:45:28,413 - INFO - 有效图像: hurricane-florence_00000013_post_disaster.png
+2025-05-19 11:45:28,413 - INFO - 有效图像: hurricane-florence_00000013_pre_disaster.png
+2025-05-19 11:45:28,437 - INFO - 找到 568 张有效图像用于训练
+2025-05-19 11:45:28,437 - INFO - 训练数据集大小: 1753
+2025-05-19 11:45:28,437 - INFO - 测试数据集大小: 568
+2025-05-19 11:45:28,437 - INFO - 加载预训练模型 vit_b 从 sam_vit_b_01ec64.pth
+2025-05-19 11:45:29,369 - INFO - ===== Epoch 1/1 =====
+2025-05-19 11:45:29,369 - INFO - 当前学习率: 0.00001000
+2025-05-19 11:45:29,369 - INFO - 训练数据加载器长度: 110
+2025-05-19 11:45:40,477 - INFO - 批次 0 - 图像形状: torch.Size([16, 3, 1024, 1024]), 掩码形状: torch.Size([16, 1, 1024, 1024])
+2025-05-19 11:45:40,478 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2])]
+2025-05-19 11:45:42,441 - INFO - 样本 0 有效掩码数: 1, 损失: 0.9178

@@ -1,0 +1,44 @@
+2025-05-16 10:10:15,460 - INFO - 设备: cuda
+2025-05-16 10:10:15,460 - INFO - 模型类型: vit_b
+2025-05-16 10:10:15,460 - INFO - 提示类型: point
+2025-05-16 10:10:15,461 - INFO - 训练目录: train
+2025-05-16 10:10:15,461 - INFO - 测试目录: test
+2025-05-16 10:10:15,461 - INFO - 日志保存目录: logs
+2025-05-16 10:10:15,461 - INFO - 模型保存目录: checkpoints
+2025-05-16 10:10:15,461 - INFO - 在train中找到子目录: ['images', 'labels', 'train_targets']
+2025-05-16 10:10:15,462 - INFO - 在test中找到子目录: ['images', 'labels', 'test_targets']
+2025-05-16 10:10:15,462 - INFO - 训练图像目录: train\images
+2025-05-16 10:10:15,462 - INFO - 训练标签目录: train\labels
+2025-05-16 10:10:15,462 - INFO - 训练掩码目录: train\train_targets
+2025-05-16 10:10:15,462 - INFO - 测试图像目录: test\images
+2025-05-16 10:10:15,462 - INFO - 测试标签目录: test\labels
+2025-05-16 10:10:15,462 - INFO - 测试掩码目录: test\test_targets
+2025-05-16 10:10:15,467 - INFO - 找到 5598 张图像
+2025-05-16 10:10:15,472 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000000_post_disaster_target.png', 'guatemala-volcano_00000000_pre_disaster_target.png', 'guatemala-volcano_00000001_post_disaster_target.png', 'guatemala-volcano_00000001_pre_disaster_target.png', 'guatemala-volcano_00000002_post_disaster_target.png', 'guatemala-volcano_00000002_pre_disaster_target.png', 'guatemala-volcano_00000006_post_disaster_target.png', 'guatemala-volcano_00000006_pre_disaster_target.png', 'guatemala-volcano_00000007_post_disaster_target.png', 'guatemala-volcano_00000007_pre_disaster_target.png']
+2025-05-16 10:10:15,473 - INFO - 有效图像: guatemala-volcano_00000000_post_disaster.png
+2025-05-16 10:10:15,473 - INFO - 有效图像: guatemala-volcano_00000000_pre_disaster.png
+2025-05-16 10:10:15,474 - INFO - 有效图像: guatemala-volcano_00000001_post_disaster.png
+2025-05-16 10:10:15,474 - INFO - 有效图像: guatemala-volcano_00000001_pre_disaster.png
+2025-05-16 10:10:15,474 - INFO - 有效图像: guatemala-volcano_00000002_post_disaster.png
+2025-05-16 10:10:15,723 - INFO - 找到 5598 张有效图像用于训练
+2025-05-16 10:10:15,725 - INFO - 找到 1866 张图像
+2025-05-16 10:10:15,727 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000003_post_disaster_target.png', 'guatemala-volcano_00000003_pre_disaster_target.png', 'guatemala-volcano_00000005_post_disaster_target.png', 'guatemala-volcano_00000005_pre_disaster_target.png', 'guatemala-volcano_00000009_post_disaster_target.png', 'guatemala-volcano_00000009_pre_disaster_target.png', 'guatemala-volcano_00000011_post_disaster_target.png', 'guatemala-volcano_00000011_pre_disaster_target.png', 'guatemala-volcano_00000021_post_disaster_target.png', 'guatemala-volcano_00000021_pre_disaster_target.png']
+2025-05-16 10:10:15,728 - INFO - 有效图像: guatemala-volcano_00000003_post_disaster.png
+2025-05-16 10:10:15,728 - INFO - 有效图像: guatemala-volcano_00000003_pre_disaster.png
+2025-05-16 10:10:15,728 - INFO - 有效图像: guatemala-volcano_00000005_post_disaster.png
+2025-05-16 10:10:15,729 - INFO - 有效图像: guatemala-volcano_00000005_pre_disaster.png
+2025-05-16 10:10:15,729 - INFO - 有效图像: guatemala-volcano_00000009_post_disaster.png
+2025-05-16 10:10:15,812 - INFO - 找到 1866 张有效图像用于训练
+2025-05-16 10:10:15,812 - INFO - 训练数据集大小: 5598
+2025-05-16 10:10:15,812 - INFO - 测试数据集大小: 1866
+2025-05-16 10:10:15,813 - INFO - 加载预训练模型 vit_b 从 sam_vit_b_01ec64.pth
+2025-05-16 10:10:16,507 - INFO - ===== Epoch 1/1 =====
+2025-05-16 10:10:16,507 - INFO - 当前学习率: 0.00001000
+2025-05-16 10:10:16,509 - INFO - 训练数据加载器长度: 700
+2025-05-16 10:10:25,703 - INFO - 批次 0 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-16 10:10:25,703 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2])]
+2025-05-16 10:10:28,843 - INFO - 样本 0 有效掩码数: 1, 损失: 0.8980
+2025-05-16 10:10:40,351 - ERROR - 处理批次 0 样本 3 时出错: CUDA out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 11.94 GiB of which 0 bytes is free. Of the allocated memory 25.52 GiB is allocated by PyTorch, and 362.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2025-05-16 10:10:44,051 - ERROR - 处理批次 0 样本 4 时出错: CUDA out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 11.94 GiB of which 0 bytes is free. Of the allocated memory 25.52 GiB is allocated by PyTorch, and 362.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2025-05-16 10:10:47,871 - ERROR - 处理批次 0 样本 5 时出错: CUDA out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 11.94 GiB of which 0 bytes is free. Of the allocated memory 25.52 GiB is allocated by PyTorch, and 362.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2025-05-16 10:10:52,233 - ERROR - 处理批次 0 样本 6 时出错: CUDA out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 11.94 GiB of which 0 bytes is free. Of the allocated memory 25.52 GiB is allocated by PyTorch, and 362.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

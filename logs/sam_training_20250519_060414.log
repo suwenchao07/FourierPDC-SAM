@@ -1,0 +1,47 @@
+2025-05-19 06:04:14,916 - INFO - 在filtered_dataset/test中找到子目录: ['images', 'labels', 'targets']
+2025-05-19 06:04:14,916 - INFO - 测试图像目录: filtered_dataset/test/images
+2025-05-19 06:04:14,916 - INFO - 测试标签目录: filtered_dataset/test/labels
+2025-05-19 06:04:14,916 - INFO - 测试掩码目录: filtered_dataset/test/targets
+2025-05-19 06:04:14,917 - INFO - 找到 568 张图像
+2025-05-19 06:04:14,917 - INFO - 掩码目录中的前10个文件: ['hurricane-florence_00000004_pre_disaster_target.png', 'hurricane-florence_00000005_post_disaster_target.png', 'hurricane-florence_00000005_pre_disaster_target.png', 'hurricane-florence_00000013_post_disaster_target.png', 'hurricane-florence_00000013_pre_disaster_target.png', 'hurricane-florence_00000019_post_disaster_target.png', 'hurricane-florence_00000019_pre_disaster_target.png', 'hurricane-florence_00000046_post_disaster_target.png', 'hurricane-florence_00000046_pre_disaster_target.png', 'hurricane-florence_00000087_post_disaster_target.png']
+2025-05-19 06:04:14,917 - INFO - 有效图像: hurricane-florence_00000004_pre_disaster.png
+2025-05-19 06:04:14,917 - INFO - 有效图像: hurricane-florence_00000005_post_disaster.png
+2025-05-19 06:04:14,917 - INFO - 有效图像: hurricane-florence_00000005_pre_disaster.png
+2025-05-19 06:04:14,917 - INFO - 有效图像: hurricane-florence_00000013_post_disaster.png
+2025-05-19 06:04:14,917 - INFO - 有效图像: hurricane-florence_00000013_pre_disaster.png
+2025-05-19 06:04:14,924 - INFO - 找到 568 张有效图像用于训练
+2025-05-19 06:04:14,924 - INFO - 测试数据集大小: 568
+2025-05-19 06:04:14,924 - INFO - 加载模型 vit_b 从 checkpoints/sam_vit_b_best.pth
+2025-05-19 06:04:18,473 - INFO - 模型加载成功
+2025-05-19 06:04:18,475 - INFO - 总参数量: 93,735,472 (93.74M)
+2025-05-19 06:04:18,475 - INFO - 可训练参数量: 93,735,472 (93.74M)
+2025-05-19 06:04:18,475 - INFO - 
+各模块参数量:
+2025-05-19 06:04:18,476 - INFO -   image_encoder: 89,670,912 (89.67M)
+2025-05-19 06:04:18,476 - INFO -   prompt_encoder: 6,220 (0.01M)
+2025-05-19 06:04:18,476 - INFO -   mask_decoder: 4,058,340 (4.06M)
+2025-05-19 06:04:18,507 - ERROR - 计算FLOPs时出错: Sam.forward() missing 1 required positional argument: 'multimask_output'
+2025-05-19 06:04:56,985 - INFO - Step [10/142], Avg IoU: 0.7601, Avg Dice: 0.8597
+2025-05-19 06:05:01,473 - INFO - Step [20/142], Avg IoU: 0.7561, Avg Dice: 0.8571
+2025-05-19 06:05:05,926 - INFO - Step [30/142], Avg IoU: 0.7552, Avg Dice: 0.8566
+2025-05-19 06:05:10,352 - INFO - Step [40/142], Avg IoU: 0.7416, Avg Dice: 0.8471
+2025-05-19 06:05:14,876 - INFO - Step [50/142], Avg IoU: 0.7442, Avg Dice: 0.8489
+2025-05-19 06:05:19,308 - INFO - Step [60/142], Avg IoU: 0.7485, Avg Dice: 0.8520
+2025-05-19 06:05:23,755 - INFO - Step [70/142], Avg IoU: 0.7414, Avg Dice: 0.8475
+2025-05-19 06:05:28,266 - INFO - Step [80/142], Avg IoU: 0.7325, Avg Dice: 0.8418
+2025-05-19 06:05:32,764 - INFO - Step [90/142], Avg IoU: 0.7276, Avg Dice: 0.8386
+2025-05-19 06:05:37,280 - INFO - Step [100/142], Avg IoU: 0.7292, Avg Dice: 0.8398
+2025-05-19 06:05:41,740 - INFO - Step [110/142], Avg IoU: 0.7330, Avg Dice: 0.8425
+2025-05-19 06:05:46,247 - INFO - Step [120/142], Avg IoU: 0.7339, Avg Dice: 0.8431
+2025-05-19 06:05:50,769 - INFO - Step [130/142], Avg IoU: 0.7328, Avg Dice: 0.8425
+2025-05-19 06:05:55,302 - INFO - Step [140/142], Avg IoU: 0.7287, Avg Dice: 0.8393
+2025-05-19 06:05:56,308 - INFO - ========== 评估结果 ==========
+2025-05-19 06:05:56,309 - INFO - 平均IoU: 0.7276
+2025-05-19 06:05:56,309 - INFO - 平均Dice系数: 0.8386
+2025-05-19 06:05:56,309 - INFO - 平均精确率: 0.8511
+2025-05-19 06:05:56,309 - INFO - 平均召回率: 0.8322
+2025-05-19 06:05:56,309 - INFO - 平均F1分数: 0.8386
+2025-05-19 06:05:56,309 - INFO - 平均边界F1分数: 0.5103
+2025-05-19 06:05:56,310 - INFO - 评估样本数: 400
+2025-05-19 06:05:56,334 - INFO - 评估完成！
+2025-05-19 06:05:56,334 - INFO - 结果已保存到 evaluation_results

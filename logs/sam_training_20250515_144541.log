@@ -1,0 +1,84 @@
+2025-05-15 14:45:41,224 - INFO - 找到 5598 张图像用于训练
+2025-05-15 14:45:41,225 - INFO - 将使用labels和targets文件夹中的数据进行综合训练
+2025-05-15 14:45:41,225 - INFO - 数据集大小: 5598
+2025-05-15 14:45:41,225 - INFO - 逐个测试样本...
+2025-05-15 14:45:41,257 - INFO - 
+样本 0:
+2025-05-15 14:45:41,257 - INFO -   image: 形状=torch.Size([3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,258 - INFO -     值范围: [-2.015155553817749, 2.5877127647399902]
+2025-05-15 14:45:41,258 - INFO -   masks: 形状=torch.Size([1, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,259 - INFO -     值范围: [0.0, 1.0]
+2025-05-15 14:45:41,259 - INFO -   prompts: 形状=torch.Size([0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,259 - INFO -   prompt_labels: 形状=torch.Size([0]), 类型=torch.int64
+2025-05-15 14:45:41,259 - INFO -   image_path: 类型=<class 'str'>
+2025-05-15 14:45:41,285 - INFO - 
+样本 1:
+2025-05-15 14:45:41,285 - INFO -   image: 形状=torch.Size([3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,286 - INFO -     值范围: [-2.1179039478302, 2.640000104904175]
+2025-05-15 14:45:41,286 - INFO -   masks: 形状=torch.Size([1, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,286 - INFO -     值范围: [0.0, 1.0]
+2025-05-15 14:45:41,287 - INFO -   prompts: 形状=torch.Size([0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,287 - INFO -   prompt_labels: 形状=torch.Size([0]), 类型=torch.int64
+2025-05-15 14:45:41,287 - INFO -   image_path: 类型=<class 'str'>
+2025-05-15 14:45:41,318 - WARNING - 掩码 train\targets\guatemala-volcano_00000001_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:45:41,318 - WARNING - 图像 guatemala-volcano_00000001_post_disaster.png 没有对应的掩码数据
+2025-05-15 14:45:41,319 - INFO - 
+样本 2:
+2025-05-15 14:45:41,319 - INFO -   image: 形状=torch.Size([3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,320 - INFO -     值范围: [-1.9809060096740723, 2.6051416397094727]
+2025-05-15 14:45:41,321 - INFO -   masks: 形状=torch.Size([0, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,321 - INFO -   prompts: 形状=torch.Size([0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,321 - INFO -   prompt_labels: 形状=torch.Size([0]), 类型=torch.int64
+2025-05-15 14:45:41,321 - INFO -   image_path: 类型=<class 'str'>
+2025-05-15 14:45:41,321 - WARNING - 样本 2 没有掩码!
+2025-05-15 14:45:41,351 - INFO - 
+样本 3:
+2025-05-15 14:45:41,351 - INFO -   image: 形状=torch.Size([3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,352 - INFO -     值范围: [-2.1179039478302, 2.640000104904175]
+2025-05-15 14:45:41,352 - INFO -   masks: 形状=torch.Size([1, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,353 - INFO -     值范围: [0.0, 1.0]
+2025-05-15 14:45:41,353 - INFO -   prompts: 形状=torch.Size([0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,353 - INFO -   prompt_labels: 形状=torch.Size([0]), 类型=torch.int64
+2025-05-15 14:45:41,353 - INFO -   image_path: 类型=<class 'str'>
+2025-05-15 14:45:41,377 - WARNING - 掩码 train\targets\guatemala-volcano_00000002_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:45:41,377 - WARNING - 图像 guatemala-volcano_00000002_post_disaster.png 没有对应的掩码数据
+2025-05-15 14:45:41,378 - INFO - 
+样本 4:
+2025-05-15 14:45:41,378 - INFO -   image: 形状=torch.Size([3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,378 - INFO -     值范围: [-1.998030662536621, 2.640000104904175]
+2025-05-15 14:45:41,378 - INFO -   masks: 形状=torch.Size([0, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,379 - INFO -   prompts: 形状=torch.Size([0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,379 - INFO -   prompt_labels: 形状=torch.Size([0]), 类型=torch.int64
+2025-05-15 14:45:41,379 - INFO -   image_path: 类型=<class 'str'>
+2025-05-15 14:45:41,379 - WARNING - 样本 4 没有掩码!
+2025-05-15 14:45:41,379 - INFO - 
+测试批次加载...
+2025-05-15 14:45:41,403 - WARNING - 掩码 train\targets\socal-fire_00000089_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:45:41,404 - WARNING - 图像 socal-fire_00000089_post_disaster.png 没有对应的掩码数据
+2025-05-15 14:45:41,434 - INFO - 
+批次 0:
+2025-05-15 14:45:41,435 - INFO -   image: 形状=torch.Size([2, 3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,439 - INFO -     包含NaN: False, 包含Inf: False
+2025-05-15 14:45:41,441 - INFO -     值范围: [-2.0494048595428467, 2.640000104904175]
+2025-05-15 14:45:41,441 - INFO -   masks: 形状=torch.Size([2, 1, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,442 - INFO -     包含NaN: False, 包含Inf: False
+2025-05-15 14:45:41,443 - INFO -     值范围: [0.0, 1.0]
+2025-05-15 14:45:41,443 - INFO -   prompts: 形状=torch.Size([2, 0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,443 - INFO -   prompt_labels: 形状=torch.Size([2, 0]), 类型=torch.int64
+2025-05-15 14:45:41,443 - INFO -   image_path: 类型=<class 'list'>
+2025-05-15 14:45:41,443 - INFO -   非零掩码数量: 1 / 2
+2025-05-15 14:45:41,468 - WARNING - 掩码 train\targets\hurricane-michael_00000109_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:45:41,468 - WARNING - 图像 hurricane-michael_00000109_post_disaster.png 没有对应的掩码数据
+2025-05-15 14:45:41,496 - INFO - 
+批次 1:
+2025-05-15 14:45:41,497 - INFO -   image: 形状=torch.Size([2, 3, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,501 - INFO -     包含NaN: False, 包含Inf: False
+2025-05-15 14:45:41,502 - INFO -     值范围: [-2.0494048595428467, 2.640000104904175]
+2025-05-15 14:45:41,502 - INFO -   masks: 形状=torch.Size([2, 1, 1024, 1024]), 类型=torch.float32
+2025-05-15 14:45:41,504 - INFO -     包含NaN: False, 包含Inf: False
+2025-05-15 14:45:41,504 - INFO -     值范围: [0.0, 1.0]
+2025-05-15 14:45:41,504 - INFO -   prompts: 形状=torch.Size([2, 0, 2]), 类型=torch.float32
+2025-05-15 14:45:41,504 - INFO -   prompt_labels: 形状=torch.Size([2, 0]), 类型=torch.int64
+2025-05-15 14:45:41,504 - INFO -   image_path: 类型=<class 'list'>
+2025-05-15 14:45:41,505 - INFO -   非零掩码数量: 1 / 2
+2025-05-15 14:45:41,505 - INFO - 数据加载测试完成！

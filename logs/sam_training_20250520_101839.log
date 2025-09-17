@@ -1,0 +1,58 @@
+2025-05-20 10:18:39,475 - INFO - 加载模型 vit_b 从 ./checkpoints/sam_vit_b_best.pth
+2025-05-20 10:18:40,486 - INFO - 模型加载成功
+2025-05-20 10:18:40,486 - INFO - 在文件夹 D:\Desktop\pre 中找到 9 张图片
+2025-05-20 10:18:40,501 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000004_pre_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,501 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,516 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000005_post_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,516 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,531 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000005_pre_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,531 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,546 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000013_post_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,546 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,561 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000013_pre_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,561 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,576 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000046_post_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,576 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,591 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000087_post_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,591 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,606 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000087_pre_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,606 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,621 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000169_post_disaster.png 时出错: name 'transforms' is not defined
+2025-05-20 10:18:40,621 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 715, in predict_folder_images
+    transform = transforms.Compose([
+NameError: name 'transforms' is not defined
+
+2025-05-20 10:18:40,621 - INFO - 预测完成！结果已保存到 ./predictions

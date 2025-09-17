@@ -1,0 +1,130 @@
+2025-05-20 10:23:25,101 - INFO - 加载模型 vit_b 从 ./checkpoints/sam_vit_b_best.pth
+2025-05-20 10:23:26,346 - INFO - 模型加载成功
+2025-05-20 10:23:26,346 - INFO - 在文件夹 D:\Desktop\pre 中找到 9 张图片
+2025-05-20 10:23:27,483 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000004_pre_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:27,483 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:27,716 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000005_post_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:27,716 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:27,951 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000005_pre_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:27,951 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:28,176 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000013_post_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:28,176 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:28,416 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000013_pre_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:28,416 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:28,646 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000046_post_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:28,646 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:28,871 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000087_post_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:28,871 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:29,101 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000087_pre_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:29,101 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:29,326 - ERROR - 处理图片 D:\Desktop\pre\hurricane-florence_00000169_post_disaster.png 时出错: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+2025-05-20 10:23:29,326 - ERROR - Traceback (most recent call last):
+  File "D:\Desktop\segment_PDC_1\predict.py", line 794, in predict_folder_images
+    heatmap_data = cv2.resize(prob_map, (w, h), interpolation=cv2.INTER_LINEAR)
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'resize'
+> Overload resolution failed:
+>  - src is not a numpy array, neither a scalar
+>  - Expected Ptr<cv::UMat> for argument 'src'
+
+
+2025-05-20 10:23:29,331 - INFO - 预测完成！结果已保存到 ./predictions

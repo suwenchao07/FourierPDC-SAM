@@ -1,0 +1,4 @@
+2025-05-15 14:42:35,936 - WARNING - 掩码 train\targets\midwest-flooding_00000047_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:42:35,936 - WARNING - 图像 midwest-flooding_00000047_post_disaster.png 没有对应的掩码数据
+2025-05-15 14:42:35,976 - WARNING - 掩码 train\targets\midwest-flooding_00000028_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:42:35,977 - WARNING - 图像 midwest-flooding_00000028_post_disaster.png 没有对应的掩码数据

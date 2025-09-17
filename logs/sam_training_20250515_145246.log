@@ -1,0 +1,4 @@
+2025-05-15 14:52:52,552 - WARNING - 掩码 train\targets\socal-fire_00000958_pre_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:52:52,553 - WARNING - 图像 socal-fire_00000958_pre_disaster.png 没有对应的掩码数据
+2025-05-15 14:52:52,608 - WARNING - 掩码 train\targets\hurricane-harvey_00000486_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:52:52,609 - WARNING - 图像 hurricane-harvey_00000486_post_disaster.png 没有对应的掩码数据

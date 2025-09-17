@@ -1,0 +1,37 @@
+2025-05-15 18:41:04,525 - INFO - 设备: cuda
+2025-05-15 18:41:04,525 - INFO - 模型类型: vit_b
+2025-05-15 18:41:04,525 - INFO - 提示类型: point
+2025-05-15 18:41:04,525 - INFO - 训练目录: filtered_dataset/train
+2025-05-15 18:41:04,525 - INFO - 测试目录: filtered_dataset/test
+2025-05-15 18:41:04,525 - INFO - 日志保存目录: logs
+2025-05-15 18:41:04,525 - INFO - 模型保存目录: checkpoints
+2025-05-15 18:41:04,526 - INFO - 在filtered_dataset/train中找到子目录: ['images', 'labels', 'targets']
+2025-05-15 18:41:04,526 - INFO - 在filtered_dataset/test中找到子目录: ['images', 'labels', 'targets']
+2025-05-15 18:41:04,526 - INFO - 训练图像目录: filtered_dataset/train\images
+2025-05-15 18:41:04,526 - INFO - 训练标签目录: filtered_dataset/train\labels
+2025-05-15 18:41:04,526 - INFO - 训练掩码目录: filtered_dataset/train\targets
+2025-05-15 18:41:04,526 - INFO - 测试图像目录: filtered_dataset/test\images
+2025-05-15 18:41:04,527 - INFO - 测试标签目录: filtered_dataset/test\labels
+2025-05-15 18:41:04,527 - INFO - 测试掩码目录: filtered_dataset/test\targets
+2025-05-15 18:41:04,530 - INFO - 找到 1753 张图像
+2025-05-15 18:41:04,533 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000015_post_disaster_target.png', 'guatemala-volcano_00000015_pre_disaster_target.png', 'guatemala-volcano_00000023_post_disaster_target.png', 'guatemala-volcano_00000023_pre_disaster_target.png', 'guatemala-volcano_00000025_pre_disaster_target.png', 'hurricane-florence_00000000_post_disaster_target.png', 'hurricane-florence_00000000_pre_disaster_target.png', 'hurricane-florence_00000001_post_disaster_target.png', 'hurricane-florence_00000001_pre_disaster_target.png', 'hurricane-florence_00000003_post_disaster_target.png']
+2025-05-15 18:41:04,534 - INFO - 有效图像: guatemala-volcano_00000015_post_disaster.png
+2025-05-15 18:41:04,534 - INFO - 有效图像: guatemala-volcano_00000015_pre_disaster.png
+2025-05-15 18:41:04,534 - INFO - 有效图像: guatemala-volcano_00000023_post_disaster.png
+2025-05-15 18:41:04,535 - INFO - 有效图像: guatemala-volcano_00000023_pre_disaster.png
+2025-05-15 18:41:04,535 - INFO - 有效图像: guatemala-volcano_00000025_pre_disaster.png
+2025-05-15 18:41:04,620 - INFO - 找到 1753 张有效图像用于训练
+2025-05-15 18:41:04,621 - INFO - 找到 568 张图像
+2025-05-15 18:41:04,622 - INFO - 掩码目录中的前10个文件: ['hurricane-florence_00000004_pre_disaster_target.png', 'hurricane-florence_00000005_post_disaster_target.png', 'hurricane-florence_00000005_pre_disaster_target.png', 'hurricane-florence_00000013_post_disaster_target.png', 'hurricane-florence_00000013_pre_disaster_target.png', 'hurricane-florence_00000019_post_disaster_target.png', 'hurricane-florence_00000019_pre_disaster_target.png', 'hurricane-florence_00000046_post_disaster_target.png', 'hurricane-florence_00000046_pre_disaster_target.png', 'hurricane-florence_00000087_post_disaster_target.png']
+2025-05-15 18:41:04,622 - INFO - 有效图像: hurricane-florence_00000004_pre_disaster.png
+2025-05-15 18:41:04,623 - INFO - 有效图像: hurricane-florence_00000005_post_disaster.png
+2025-05-15 18:41:04,623 - INFO - 有效图像: hurricane-florence_00000005_pre_disaster.png
+2025-05-15 18:41:04,623 - INFO - 有效图像: hurricane-florence_00000013_post_disaster.png
+2025-05-15 18:41:04,624 - INFO - 有效图像: hurricane-florence_00000013_pre_disaster.png
+2025-05-15 18:41:04,652 - INFO - 找到 568 张有效图像用于训练
+2025-05-15 18:41:04,653 - INFO - 训练数据集大小: 1753
+2025-05-15 18:41:04,653 - INFO - 测试数据集大小: 568
+2025-05-15 18:41:04,653 - INFO - 加载预训练模型 vit_b 从 sam_vit_b_01ec64.pth
+2025-05-15 18:41:05,278 - INFO - ===== Epoch 1/5 =====
+2025-05-15 18:41:05,278 - INFO - 当前学习率: 0.00001000
+2025-05-15 18:41:05,279 - INFO - 训练数据加载器长度: 877

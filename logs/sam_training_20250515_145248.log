@@ -1,0 +1,2 @@
+2025-05-15 14:52:52,618 - WARNING - 掩码 train\targets\hurricane-michael_00000498_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:52:52,619 - WARNING - 图像 hurricane-michael_00000498_post_disaster.png 没有对应的掩码数据

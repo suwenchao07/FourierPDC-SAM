@@ -1,0 +1,31 @@
+2025-05-20 10:24:38,697 - INFO - 加载模型 vit_b 从 ./checkpoints/sam_vit_b_best.pth
+2025-05-20 10:24:39,619 - INFO - 模型加载成功
+2025-05-20 10:24:39,619 - INFO - 在文件夹 D:\Desktop\pre 中找到 9 张图片
+2025-05-20 10:24:40,804 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:40,804 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:24:43,720 - INFO - 处理完成: hurricane-florence_00000004_pre_disaster.png
+2025-05-20 10:24:43,965 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:43,965 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:24:46,599 - INFO - 处理完成: hurricane-florence_00000005_post_disaster.png
+2025-05-20 10:24:46,839 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:46,839 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:24:49,428 - INFO - 处理完成: hurricane-florence_00000005_pre_disaster.png
+2025-05-20 10:24:49,663 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:49,663 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:24:52,308 - INFO - 处理完成: hurricane-florence_00000013_post_disaster.png
+2025-05-20 10:24:52,538 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:52,538 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:24:55,276 - INFO - 处理完成: hurricane-florence_00000013_pre_disaster.png
+2025-05-20 10:24:55,505 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:55,505 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:24:58,102 - INFO - 处理完成: hurricane-florence_00000046_post_disaster.png
+2025-05-20 10:24:58,337 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:24:58,337 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:25:00,942 - INFO - 处理完成: hurricane-florence_00000087_post_disaster.png
+2025-05-20 10:25:01,173 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:25:01,173 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:25:03,829 - INFO - 处理完成: hurricane-florence_00000087_pre_disaster.png
+2025-05-20 10:25:04,055 - INFO - low_res_logits shape: torch.Size([1, 1])
+2025-05-20 10:25:04,055 - WARNING - 意外的logits形状: torch.Size([1, 1])，将使用掩码作为热力图
+2025-05-20 10:25:06,648 - INFO - 处理完成: hurricane-florence_00000169_post_disaster.png
+2025-05-20 10:25:06,648 - INFO - 预测完成！结果已保存到 ./predictions

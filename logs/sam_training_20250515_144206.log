@@ -1,0 +1,7 @@
+2025-05-15 14:42:06,986 - INFO - 设备: cuda
+2025-05-15 14:42:06,986 - INFO - 模型类型: vit_b
+2025-05-15 14:42:06,993 - INFO - 找到 5598 张图像用于训练
+2025-05-15 14:42:06,993 - INFO - 将使用labels和targets文件夹中的数据进行综合训练
+2025-05-15 14:42:06,994 - INFO - 测试数据集的第一个批次...
+2025-05-15 14:42:07,046 - WARNING - 掩码 train\targets\santa-rosa-wildfire_00000327_pre_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:42:07,046 - WARNING - 图像 santa-rosa-wildfire_00000327_pre_disaster.png 没有对应的掩码数据

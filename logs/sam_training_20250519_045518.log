@@ -1,0 +1,94 @@
+2025-05-19 04:55:19,022 - INFO - 设备: cuda
+2025-05-19 04:55:19,022 - INFO - 模型类型: vit_b
+2025-05-19 04:55:19,022 - INFO - 提示类型: point
+2025-05-19 04:55:19,022 - INFO - 训练目录: filtered_dataset/train
+2025-05-19 04:55:19,022 - INFO - 测试目录: filtered_dataset/test
+2025-05-19 04:55:19,022 - INFO - 日志保存目录: logs
+2025-05-19 04:55:19,022 - INFO - 模型保存目录: checkpoints
+2025-05-19 04:55:19,022 - INFO - 在filtered_dataset/train中找到子目录: ['images', 'labels', 'targets']
+2025-05-19 04:55:19,022 - INFO - 在filtered_dataset/test中找到子目录: ['images', 'labels', 'targets']
+2025-05-19 04:55:19,022 - INFO - 训练图像目录: filtered_dataset/train/images
+2025-05-19 04:55:19,022 - INFO - 训练标签目录: filtered_dataset/train/labels
+2025-05-19 04:55:19,022 - INFO - 训练掩码目录: filtered_dataset/train/targets
+2025-05-19 04:55:19,022 - INFO - 测试图像目录: filtered_dataset/test/images
+2025-05-19 04:55:19,022 - INFO - 测试标签目录: filtered_dataset/test/labels
+2025-05-19 04:55:19,022 - INFO - 测试掩码目录: filtered_dataset/test/targets
+2025-05-19 04:55:19,023 - INFO - 找到 1753 张图像
+2025-05-19 04:55:19,024 - INFO - 掩码目录中的前10个文件: ['guatemala-volcano_00000015_post_disaster_target.png', 'guatemala-volcano_00000015_pre_disaster_target.png', 'guatemala-volcano_00000023_post_disaster_target.png', 'guatemala-volcano_00000023_pre_disaster_target.png', 'guatemala-volcano_00000025_pre_disaster_target.png', 'hurricane-florence_00000000_post_disaster_target.png', 'hurricane-florence_00000000_pre_disaster_target.png', 'hurricane-florence_00000001_post_disaster_target.png', 'hurricane-florence_00000001_pre_disaster_target.png', 'hurricane-florence_00000003_post_disaster_target.png']
+2025-05-19 04:55:19,024 - INFO - 有效图像: guatemala-volcano_00000015_post_disaster.png
+2025-05-19 04:55:19,024 - INFO - 有效图像: guatemala-volcano_00000015_pre_disaster.png
+2025-05-19 04:55:19,024 - INFO - 有效图像: guatemala-volcano_00000023_post_disaster.png
+2025-05-19 04:55:19,024 - INFO - 有效图像: guatemala-volcano_00000023_pre_disaster.png
+2025-05-19 04:55:19,024 - INFO - 有效图像: guatemala-volcano_00000025_pre_disaster.png
+2025-05-19 04:55:19,044 - INFO - 找到 1753 张有效图像用于训练
+2025-05-19 04:55:19,044 - INFO - 找到 568 张图像
+2025-05-19 04:55:19,044 - INFO - 掩码目录中的前10个文件: ['hurricane-florence_00000004_pre_disaster_target.png', 'hurricane-florence_00000005_post_disaster_target.png', 'hurricane-florence_00000005_pre_disaster_target.png', 'hurricane-florence_00000013_post_disaster_target.png', 'hurricane-florence_00000013_pre_disaster_target.png', 'hurricane-florence_00000019_post_disaster_target.png', 'hurricane-florence_00000019_pre_disaster_target.png', 'hurricane-florence_00000046_post_disaster_target.png', 'hurricane-florence_00000046_pre_disaster_target.png', 'hurricane-florence_00000087_post_disaster_target.png']
+2025-05-19 04:55:19,044 - INFO - 有效图像: hurricane-florence_00000004_pre_disaster.png
+2025-05-19 04:55:19,044 - INFO - 有效图像: hurricane-florence_00000005_post_disaster.png
+2025-05-19 04:55:19,044 - INFO - 有效图像: hurricane-florence_00000005_pre_disaster.png
+2025-05-19 04:55:19,045 - INFO - 有效图像: hurricane-florence_00000013_post_disaster.png
+2025-05-19 04:55:19,045 - INFO - 有效图像: hurricane-florence_00000013_pre_disaster.png
+2025-05-19 04:55:19,051 - INFO - 找到 568 张有效图像用于训练
+2025-05-19 04:55:19,051 - INFO - 训练数据集大小: 1753
+2025-05-19 04:55:19,051 - INFO - 测试数据集大小: 568
+2025-05-19 04:55:19,051 - INFO - 加载预训练模型 vit_b 从 sam_vit_b_01ec64.pth
+2025-05-19 04:55:21,874 - INFO - ===== Epoch 1/1 =====
+2025-05-19 04:55:21,875 - INFO - 当前学习率: 0.00001000
+2025-05-19 04:55:21,876 - INFO - 训练数据加载器长度: 220
+2025-05-19 04:55:23,031 - INFO - 批次 0 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:55:23,031 - INFO - 提示点形状: [torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:55:23,039 - INFO - 为样本 0 创建了应急提示点: tensor([[512., 512.]], device='cuda:0')
+2025-05-19 04:55:33,424 - INFO - Epoch [1/1], Step [10/220], Loss: 1.0712, 有效样本: 6
+2025-05-19 04:55:42,122 - INFO - Epoch [1/1], Step [20/220], Loss: 0.8194, 有效样本: 6
+2025-05-19 04:55:42,176 - INFO - 批次 20 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:55:42,176 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2])]
+2025-05-19 04:55:42,224 - INFO - 样本 0 有效掩码数: 1, 损失: 0.6932
+2025-05-19 04:55:50,982 - INFO - Epoch [1/1], Step [30/220], Loss: 0.7361, 有效样本: 7
+2025-05-19 04:55:59,270 - INFO - Epoch [1/1], Step [40/220], Loss: 0.8524, 有效样本: 6
+2025-05-19 04:55:59,325 - INFO - 批次 40 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:55:59,325 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:55:59,372 - INFO - 样本 0 有效掩码数: 1, 损失: 0.7278
+2025-05-19 04:56:07,856 - INFO - Epoch [1/1], Step [50/220], Loss: 0.7254, 有效样本: 7
+2025-05-19 04:56:16,343 - INFO - Epoch [1/1], Step [60/220], Loss: 0.7764, 有效样本: 4
+2025-05-19 04:56:16,397 - INFO - 批次 60 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:56:16,397 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2])]
+2025-05-19 04:56:16,445 - INFO - 样本 0 有效掩码数: 1, 损失: 0.7974
+2025-05-19 04:56:24,624 - INFO - Epoch [1/1], Step [70/220], Loss: 0.7366, 有效样本: 4
+2025-05-19 04:56:32,609 - INFO - Epoch [1/1], Step [80/220], Loss: 0.6962, 有效样本: 5
+2025-05-19 04:56:32,662 - INFO - 批次 80 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:56:32,662 - INFO - 提示点形状: [torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:56:32,663 - INFO - 为样本 0 创建了应急提示点: tensor([[512., 512.]], device='cuda:0')
+2025-05-19 04:56:41,006 - INFO - Epoch [1/1], Step [90/220], Loss: 0.6386, 有效样本: 7
+2025-05-19 04:56:50,054 - INFO - Epoch [1/1], Step [100/220], Loss: 0.4491, 有效样本: 5
+2025-05-19 04:56:50,111 - INFO - 批次 100 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:56:50,112 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:56:50,169 - INFO - 样本 0 有效掩码数: 1, 损失: 0.5713
+2025-05-19 04:56:58,702 - INFO - Epoch [1/1], Step [110/220], Loss: 0.4275, 有效样本: 7
+2025-05-19 04:57:07,297 - INFO - Epoch [1/1], Step [120/220], Loss: 0.3645, 有效样本: 6
+2025-05-19 04:57:07,350 - INFO - 批次 120 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:57:07,351 - INFO - 提示点形状: [torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:57:07,352 - INFO - 为样本 0 创建了应急提示点: tensor([[512., 512.]], device='cuda:0')
+2025-05-19 04:57:16,129 - INFO - Epoch [1/1], Step [130/220], Loss: 0.4607, 有效样本: 5
+2025-05-19 04:57:24,888 - INFO - Epoch [1/1], Step [140/220], Loss: 0.4305, 有效样本: 3
+2025-05-19 04:57:24,942 - INFO - 批次 140 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:57:24,943 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:57:24,993 - INFO - 样本 0 有效掩码数: 1, 损失: 0.3165
+2025-05-19 04:57:33,176 - INFO - Epoch [1/1], Step [150/220], Loss: 0.3772, 有效样本: 5
+2025-05-19 04:57:41,671 - INFO - Epoch [1/1], Step [160/220], Loss: 0.3939, 有效样本: 3
+2025-05-19 04:57:41,724 - INFO - 批次 160 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:57:41,725 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2])]
+2025-05-19 04:57:41,774 - INFO - 样本 0 有效掩码数: 1, 损失: 0.3383
+2025-05-19 04:57:50,144 - INFO - Epoch [1/1], Step [170/220], Loss: 0.3123, 有效样本: 7
+2025-05-19 04:57:58,413 - INFO - Epoch [1/1], Step [180/220], Loss: 0.3438, 有效样本: 6
+2025-05-19 04:57:58,467 - INFO - 批次 180 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:57:58,467 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([1, 2])]
+2025-05-19 04:57:58,515 - INFO - 样本 0 有效掩码数: 1, 损失: 0.3901
+2025-05-19 04:58:07,115 - INFO - Epoch [1/1], Step [190/220], Loss: 0.2603, 有效样本: 6
+2025-05-19 04:58:15,905 - INFO - Epoch [1/1], Step [200/220], Loss: 0.3485, 有效样本: 5
+2025-05-19 04:58:15,959 - INFO - 批次 200 - 图像形状: torch.Size([8, 3, 1024, 1024]), 掩码形状: torch.Size([8, 1, 1024, 1024])
+2025-05-19 04:58:15,959 - INFO - 提示点形状: [torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([0, 2]), torch.Size([0, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2]), torch.Size([1, 2])]
+2025-05-19 04:58:16,010 - INFO - 样本 0 有效掩码数: 1, 损失: 0.2222
+2025-05-19 04:58:24,608 - INFO - Epoch [1/1], Step [210/220], Loss: 0.3087, 有效样本: 6
+2025-05-19 04:58:32,369 - INFO - Epoch [1/1], Step [220/220], Loss: 0.3472, 有效样本: 1
+2025-05-19 04:58:32,451 - INFO - 跳过的批次: 0/220
+2025-05-19 04:58:32,451 - INFO - Epoch [1/1], 平均训练损失: 0.5450

@@ -1,0 +1,39 @@
+2025-05-19 05:09:41,608 - INFO - 在filtered_dataset/test中找到子目录: ['images', 'labels', 'targets']
+2025-05-19 05:09:41,609 - INFO - 测试图像目录: filtered_dataset/test/images
+2025-05-19 05:09:41,609 - INFO - 测试标签目录: filtered_dataset/test/labels
+2025-05-19 05:09:41,609 - INFO - 测试掩码目录: filtered_dataset/test/targets
+2025-05-19 05:09:41,609 - INFO - 找到 568 张图像
+2025-05-19 05:09:41,609 - INFO - 掩码目录中的前10个文件: ['hurricane-florence_00000004_pre_disaster_target.png', 'hurricane-florence_00000005_post_disaster_target.png', 'hurricane-florence_00000005_pre_disaster_target.png', 'hurricane-florence_00000013_post_disaster_target.png', 'hurricane-florence_00000013_pre_disaster_target.png', 'hurricane-florence_00000019_post_disaster_target.png', 'hurricane-florence_00000019_pre_disaster_target.png', 'hurricane-florence_00000046_post_disaster_target.png', 'hurricane-florence_00000046_pre_disaster_target.png', 'hurricane-florence_00000087_post_disaster_target.png']
+2025-05-19 05:09:41,609 - INFO - 有效图像: hurricane-florence_00000004_pre_disaster.png
+2025-05-19 05:09:41,609 - INFO - 有效图像: hurricane-florence_00000005_post_disaster.png
+2025-05-19 05:09:41,609 - INFO - 有效图像: hurricane-florence_00000005_pre_disaster.png
+2025-05-19 05:09:41,609 - INFO - 有效图像: hurricane-florence_00000013_post_disaster.png
+2025-05-19 05:09:41,609 - INFO - 有效图像: hurricane-florence_00000013_pre_disaster.png
+2025-05-19 05:09:41,616 - INFO - 找到 568 张有效图像用于训练
+2025-05-19 05:09:41,616 - INFO - 测试数据集大小: 568
+2025-05-19 05:09:41,616 - INFO - 加载模型 vit_b 从 checkpoints/sam_vit_b_best.pth
+2025-05-19 05:09:45,224 - INFO - 模型加载成功
+2025-05-19 05:10:29,805 - INFO - Step [10/142], Avg IoU: 0.4368, Avg Dice: 0.5969
+2025-05-19 05:10:34,022 - INFO - Step [20/142], Avg IoU: 0.4568, Avg Dice: 0.6160
+2025-05-19 05:10:38,211 - INFO - Step [30/142], Avg IoU: 0.4480, Avg Dice: 0.6071
+2025-05-19 05:10:42,376 - INFO - Step [40/142], Avg IoU: 0.4457, Avg Dice: 0.6057
+2025-05-19 05:10:46,562 - INFO - Step [50/142], Avg IoU: 0.4422, Avg Dice: 0.6031
+2025-05-19 05:10:50,706 - INFO - Step [60/142], Avg IoU: 0.4391, Avg Dice: 0.6008
+2025-05-19 05:10:54,879 - INFO - Step [70/142], Avg IoU: 0.4387, Avg Dice: 0.6009
+2025-05-19 05:10:59,121 - INFO - Step [80/142], Avg IoU: 0.4529, Avg Dice: 0.6146
+2025-05-19 05:11:03,346 - INFO - Step [90/142], Avg IoU: 0.4518, Avg Dice: 0.6137
+2025-05-19 05:11:07,589 - INFO - Step [100/142], Avg IoU: 0.4542, Avg Dice: 0.6161
+2025-05-19 05:11:11,795 - INFO - Step [110/142], Avg IoU: 0.4634, Avg Dice: 0.6245
+2025-05-19 05:11:16,090 - INFO - Step [120/142], Avg IoU: 0.4583, Avg Dice: 0.6195
+2025-05-19 05:11:20,355 - INFO - Step [130/142], Avg IoU: 0.4597, Avg Dice: 0.6210
+2025-05-19 05:11:24,633 - INFO - Step [140/142], Avg IoU: 0.4607, Avg Dice: 0.6222
+2025-05-19 05:11:25,602 - INFO - ========== 评估结果 ==========
+2025-05-19 05:11:25,602 - INFO - 平均IoU: 0.4604
+2025-05-19 05:11:25,602 - INFO - 平均Dice系数: 0.6220
+2025-05-19 05:11:25,602 - INFO - 平均精确率: 0.5986
+2025-05-19 05:11:25,602 - INFO - 平均召回率: 0.6972
+2025-05-19 05:11:25,603 - INFO - 平均F1分数: 0.6220
+2025-05-19 05:11:25,603 - INFO - 平均边界F1分数: 0.2672
+2025-05-19 05:11:25,603 - INFO - 评估样本数: 400
+2025-05-19 05:11:25,627 - INFO - 评估完成！
+2025-05-19 05:11:25,627 - INFO - 结果已保存到 evaluation_results

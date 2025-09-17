@@ -1,0 +1,2 @@
+2025-05-15 14:52:52,548 - WARNING - 掩码 train\targets\socal-fire_00001232_post_disaster_target.png 没有前景像素，跳过
+2025-05-15 14:52:52,548 - WARNING - 图像 socal-fire_00001232_post_disaster.png 没有对应的掩码数据
